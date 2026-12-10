@@ -1,2 +1,5 @@
-# casa-paco-demo
-Démo de site web — Casa Paco, tapas &amp; paella, Paris 16e (démo non officielle par David Oliver)
+# Casa Paco — demo
+
+Démo de site web pour Casa Paco (tapas et paella, 13 rue de Bassano, Paris 16e). Site statique servi par GitHub Pages.
+
+Site de démonstration non officiel, réalisé par David Oliver. Photos : Unsplash.

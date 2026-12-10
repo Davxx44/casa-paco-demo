@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Paco — Tapas &amp; paella · Paris 16e</title>
+<meta name="description" content="Casa Paco, restaurant espagnol de tapas au 13 rue de Bassano, Paris 16e (George V). Tapas, paella, plancha, menu dégustation. Ouvert tous les jours.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=1200&q=70&auto=format&fit=crop">
+<style>
+:root{--rojo:#c8102e;--rojo2:#9e0b23;--oro:#f2b705;--crema:#fbf3e4;--tinta:#1a1414;--oliva:#5b6b2f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Space Grotesk",system-ui,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1200px,92vw);margin:auto}
+.anton{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.fr{font-family:Fraunces,Georgia,serif}
+.azulejo{background-color:#fff;background-image:radial-gradient(circle at 50% 50%,var(--oro) 0 4px,transparent 5px),radial-gradient(circle at 50% 50%,transparent 0 12px,#1f4e9c 13px 15px,transparent 16px),linear-gradient(45deg,transparent 46%,#1f4e9c 47% 53%,transparent 54%),linear-gradient(-45deg,transparent 46%,#1f4e9c 47% 53%,transparent 54%);background-size:44px 44px}
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:86px}
+.logo{text-decoration:none;font-family:Anton;font-size:2rem;text-transform:uppercase;line-height:1;color:var(--crema)}
+.logo span{color:var(--oro)}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:500;color:var(--crema)}
+nav ul a{text-decoration:none}nav ul a:hover{color:var(--oro)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;background:var(--oro);color:var(--tinta);text-decoration:none;font-weight:600;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 10px 0 -2px var(--tinta)}
+.btn.dark{background:var(--tinta);color:var(--crema)}
+.btn.out{background:transparent;border:2px solid currentColor}
+.hero .btn.out{color:var(--crema)}
+/* hero */
+.hero{background:var(--rojo);color:var(--crema);min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:110px 0 70px}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:22px;background:var(--oro)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hero .ola{font-family:Fraunces;font-style:italic;font-size:1.6rem;color:var(--oro)}
+.hero h1{font-family:Anton;text-transform:uppercase;font-size:clamp(4.2rem,10vw,9.6rem);line-height:.9;margin:10px 0 22px}
+.hero h1 .o{color:var(--oro)}
+.hero h1 span{display:block;clip-path:inset(-15% -5% 100% -5%);animation:reveal 1s cubic-bezier(.7,0,.2,1) forwards}
+.hero h1 span:nth-child(2){animation-delay:.12s}.hero h1 span:nth-child(3){animation-delay:.24s}
+@keyframes reveal{to{clip-path:inset(-15% -5% -15% -5%)}}
+.hero p{font-size:1.1rem;max-width:500px;opacity:.95}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.plate{position:relative;justify-self:center;width:min(500px,40vw);aspect-ratio:1}
+.plate img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:12px solid var(--crema);box-shadow:0 40px 80px rgba(0,0,0,.35);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sticker{position:absolute;background:var(--oro);color:var(--tinta);font-family:Anton;text-transform:uppercase;text-align:center;line-height:1;padding:16px 18px;border-radius:14px;box-shadow:6px 6px 0 var(--tinta);animation:bob 4s ease-in-out infinite}
+.sticker small{display:block;font-family:"Space Grotesk";font-weight:600;font-size:.72rem;letter-spacing:.06em;margin-top:4px}
+.s1{top:2%;right:-4%;transform:rotate(8deg);font-size:2.2rem}
+.s2{bottom:6%;left:-8%;transform:rotate(-7deg);background:var(--crema);font-size:1.5rem;animation-delay:-2s}
+@keyframes bob{50%{translate:0 -10px}}
+/* ticker */
+.ticker{background:var(--tinta);color:var(--crema);overflow:hidden;transform:rotate(-1.5deg);margin:-12px -10px 0;position:relative;z-index:3}
+.ticker div{display:flex;gap:40px;padding:18px 0;width:max-content;animation:tk 26s linear infinite;font-family:Anton;font-size:1.8rem;text-transform:uppercase}
+.ticker span:nth-child(odd){color:var(--oro)}
+@keyframes tk{to{transform:translateX(-50%)}}
+section{padding:120px 0}
+.tag{display:inline-block;background:var(--tinta);color:var(--oro);padding:6px 14px;border-radius:999px;font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.h2{font-family:Anton;text-transform:uppercase;font-size:clamp(3rem,7vw,6rem);line-height:.9;margin:18px 0}
+.h2 i{font-family:Fraunces;text-transform:none;font-weight:400;color:var(--rojo)}
+/* tapas */
+.tapas-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tapas-head p{max-width:420px;font-size:1.05rem}
+.tapas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.tapa{background:#fff;border:2px solid var(--tinta);border-radius:22px;padding:28px;position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.tapa:hover{transform:translate(-4px,-4px) rotate(-.6deg);box-shadow:8px 8px 0 var(--tinta)}
+.tapa .n{font-family:Anton;font-size:3rem;color:var(--rojo);line-height:1}
+.tapa h3{font-family:Fraunces;font-weight:600;font-size:1.7rem;margin:8px 0 6px}
+.tapa p{font-size:.95rem;color:#4a3c3c}
+.tapa .fav{position:absolute;top:22px;right:22px;background:var(--oro);font-size:.72rem;font-weight:600;padding:5px 10px;border-radius:999px;transform:rotate(5deg)}
+.tapa.big{grid-column:span 2;background:var(--tinta);color:var(--crema);display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;padding:0;overflow:hidden}
+.tapa.big img{height:100%;width:100%;object-fit:cover;min-height:280px}
+.tapa.big div{padding:30px}
+.tapa.big p{color:#d9cfc0}
+.tapa.big .n{color:var(--oro);font-size:4.4rem}
+/* casa */
+.casa{background:var(--tinta);color:var(--crema)}
+.casa-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.casa .h2 i{color:var(--oro)}
+.casa p{color:#d9cfc0;margin-bottom:14px;max-width:480px;font-size:1.05rem}
+.casa blockquote{font-family:Fraunces;font-style:italic;font-size:1.8rem;line-height:1.25;border-left:4px solid var(--oro);padding-left:22px;margin:30px 0}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.pics img:nth-child(2){margin-top:60px}
+.tile{height:46px}
+/* infos */
+.infos{display:grid;grid-template-columns:1.1fr .9fr;gap:30px}
+.box{background:#fff;border:2px solid var(--tinta);border-radius:26px;padding:44px}
+.box h3{font-family:Anton;text-transform:uppercase;font-size:1.6rem;color:var(--rojo);margin:24px 0 8px}
+.box h3:first-child{margin-top:0}
+.box a{text-decoration:none;font-weight:600}.box a:hover{color:var(--rojo)}
+.box li{list-style:none;display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed #cdbfa8;padding:8px 0}
+.mapbox{border:2px solid var(--tinta);border-radius:26px;overflow:hidden;min-height:420px}
+.mapbox iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+.cta-band{margin-top:30px;background:var(--oro);border:2px solid var(--tinta);border-radius:26px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta-band .anton{font-size:2.4rem;line-height:1}
+footer{background:var(--rojo);color:var(--crema);padding:40px 0;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer b{color:var(--oro)}
+.rv{opacity:0;transform:translateY(40px) rotate(.8deg);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.mcta{display:none}
+@media(max-width:960px){
+ nav ul{display:none}
+ .hero-grid,.casa-grid,.infos{grid-template-columns:1fr}
+ .plate{width:78vw;margin-top:20px}.s1{right:0}.s2{left:0}
+ .tapas{grid-template-columns:1fr}.tapa.big{grid-column:auto;grid-template-columns:1fr}
+ section{padding:84px 0}
+ .box{padding:30px 22px}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+ .mcta a{flex:1;justify-content:center;border:2px solid var(--tinta)}
+ footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 span{clip-path:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="logo" href="#">Casa <span>Paco</span></a>
+ <ul><li><a href="#tapas">Tapas</a></li><li><a href="#casa">La casa</a></li><li><a href="#infos">Infos</a></li></ul>
+ <a class="btn" href="https://www.opentable.fr/r/casa-paco-paris" target="_blank" rel="noopener">Réserver</a>
+</div></nav>
+
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="ola">¡Hola, Paris!</div>
+   <h1><span>Tapas,</span><span class="o">paella</span><span>&amp; vino.</span></h1>
+   <p>Un petit coin d'Espagne cosy et chaleureux, à deux pas du George V. Tapas à partager, paella, plancha et desserts espagnols, midi et soir, sept jours sur sept.</p>
+   <div class="ctas"><a class="btn" href="https://www.opentable.fr/r/casa-paco-paris" target="_blank" rel="noopener">Réserver une table</a><a class="btn out" href="tel:+33615453187">06 15 45 31 87</a></div>
+  </div>
+  <div class="plate">
+   <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=1200&q=70&auto=format&fit=crop" alt="Paella dans sa poêle">
+   <div class="sticker s1">25 €<small>Menu dégustation tapas</small></div>
+   <div class="sticker s2">13 rue de Bassano<small>Paris 16e · George V</small></div>
+  </div>
+ </div>
+</header>
+<div class="ticker" aria-hidden="true"><div>
+ <span>Croquetas</span><span>Calamares</span><span>Paella</span><span>Plancha</span><span>Vino tinto</span><span>Postres</span><span>Terraza</span>
+ <span>Croquetas</span><span>Calamares</span><span>Paella</span><span>Plancha</span><span>Vino tinto</span><span>Postres</span><span>Terraza</span>
+</div></div>
+
+<section id="tapas"><div class="wrap">
+ <div class="tapas-head rv"><div><span class="tag">La carta</span><h2 class="h2">À partager, <i>como en casa</i></h2></div><p>On commande quelques assiettes, on les pose au centre et chacun pioche. C'est comme ça qu'on mange en Espagne.</p></div>
+ <div class="tapas">
+  <article class="tapa big rv"><img loading="lazy" src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=900&q=70&auto=format&fit=crop" alt="Paella aux fruits de mer"><div><div class="n">25 €</div><h3>Le menu dégustation</h3><p>Un tour de nos tapas, par personne, pour découvrir la maison. Idéal pour une première fois.</p></div></article>
+  <article class="tapa rv"><span class="fav">Les clients adorent</span><div class="n">01</div><h3>Calamares fritos</h3><p>Dorés et croustillants, avec un trait de citron.</p></div>
+  <article class="tapa rv"><span class="fav">Les clients adorent</span><div class="n">02</div><h3>Croquetas</h3><p>Fondantes à cœur, le classique des bars de tapas.</p></div>
+  <article class="tapa rv"><div class="n">03</div><h3>Paella</h3><p>Le riz safrané qui se partage, au centre de la table.</p></div>
+  <article class="tapa rv"><div class="n">04</div><h3>A la plancha</h3><p>Saisi vif, juste ce qu'il faut, comme sur la côte.</p></div>
+ </div>
+ <p class="rv" style="margin-top:28px;font-size:.88rem;color:#6b5a52">Plats d'environ 10 à 25 €. Comptez 20 à 30 € par personne. Carte complète sur place.</p>
+</div></section>
+
+<div class="tile azulejo" aria-hidden="true"></div>
+<section class="casa" id="casa"><div class="wrap casa-grid">
+ <div class="rv">
+  <span class="tag" style="background:var(--oro);color:var(--tinta)">La casa</span>
+  <h2 class="h2">Un rincón <i>de España</i></h2>
+  <p>Rue de Bassano, entre les Champs-Élysées et l'avenue George V, Casa Paco vous reçoit dans un décor d'Espagne : bouteilles de vin, banquettes et taureaux aux murs.</p>
+  <blockquote>« Un petit endroit cosy, une ambiance chaleureuse et authentique. »</blockquote>
+  <p>Et dès les beaux jours, la terrasse vous attend.</p>
+ </div>
+ <div class="pics rv"><img loading="lazy" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=700&q=70&auto=format&fit=crop" alt="Verres de vin rouge"><img loading="lazy" src="https://images.unsplash.com/photo-1592861956120-e524fc739696?w=700&q=70&auto=format&fit=crop" alt="Amis partageant un repas"></div>
+</div></section>
+<div class="tile azulejo" aria-hidden="true"></div>
+
+<section id="infos"><div class="wrap">
+ <div class="rv" style="margin-bottom:40px"><span class="tag">Venir</span><h2 class="h2">¿Nos <i>vemos?</i></h2></div>
+ <div class="infos">
+  <div class="box rv">
+   <h3>Adresse</h3><p>13 rue de Bassano<br>75116 Paris · Métro George V</p>
+   <h3>Horaires · tous les jours</h3>
+   <ul><li><span>Midi</span><span>12h – 14h30</span></li><li><span>Soir</span><span>19h30 – 23h30</span></li></ul>
+   <h3>Réservations</h3>
+   <p>Mobile : <a href="tel:+33615453187">+33 6 15 45 31 87</a><br>Restaurant : <a href="tel:+33147209815">+33 1 47 20 98 15</a><br><a href="https://www.opentable.fr/r/casa-paco-paris" target="_blank" rel="noopener">Réserver sur OpenTable →</a></p>
+   <p style="font-size:.85rem;color:#6b5a52;margin-top:18px">Terrasse · VISA, sans contact, Apple Pay, tickets restaurant, espèces</p>
+  </div>
+  <div class="mapbox rv"><iframe loading="lazy" title="Carte Casa Paco" src="https://www.google.com/maps?q=Casa+Paco,+13+rue+de+Bassano,+75116+Paris&output=embed"></iframe></div>
+ </div>
+ <div class="cta-band rv"><div class="anton">Ce soir, tapas ?</div><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn dark" href="https://www.opentable.fr/r/casa-paco-paris" target="_blank" rel="noopener">Réserver en ligne</a><a class="btn dark" href="tel:+33615453187">Appeler</a></div></div>
+</div></section>
+
+<footer><div class="wrap"><span><b>Casa Paco</b> · 13 rue de Bassano, Paris 16e</span><span>Site de démonstration non officiel · Démo réalisée par <b>David Oliver</b></span></div></footer>
+<div class="mcta"><a class="btn" href="tel:+33615453187">Appeler</a><a class="btn dark" href="https://www.opentable.fr/r/casa-paco-paris" target="_blank" rel="noopener">Réserver</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
